@@ -21,6 +21,7 @@
   let activeAnnotations = [];
   let pendingSelection = null; // { exact, prefix, suffix, selector, range }
   let currentFilter = 'all'; // 'all' | 'notes' | 'ai' | 'hide_all'
+  let currentDrawerTab = 'all'; // 'all' | 'notes' | 'ai'
   let lessonPath = window.location.pathname.replace(/^\//, '');
   const coursesIdx = lessonPath.indexOf('courses/');
   if (coursesIdx !== -1) {

@@ -300,7 +300,7 @@
 
   window.ChironSync = ChironSync;
 
-  // Auto-bootstrap chiron-ide-launcher.js & chiron-page-markers.js if not yet included
+  // Load the shared reader plus missing IDE and page-marker tools.
   if (typeof document !== 'undefined') {
     const scripts = document.querySelectorAll('script[src*="chiron-client.js"]');
     if (scripts.length > 0) {
@@ -318,6 +318,12 @@
         const markersScript = document.createElement('script');
         markersScript.src = markersSrc;
         document.head.appendChild(markersScript);
+      }
+      if (!document.querySelector('script[src*="chiron-reader.js"]')) {
+        const readerSrc = clientSrc.replace('chiron-client.js', 'chiron-reader.js');
+        const readerScript = document.createElement('script');
+        readerScript.src = readerSrc;
+        document.head.appendChild(readerScript);
       }
     }
   }
