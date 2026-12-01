@@ -5,3 +5,8 @@ node_modules/
 .idea/
 __pycache__/
 *.pyc
+dist/
+
+.firebase/
+*-debug.log
+*-debug.*.log

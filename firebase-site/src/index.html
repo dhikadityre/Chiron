@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="Ruang belajar teknis Chiron.">
+    <meta http-equiv="Content-Security-Policy" content="__APP_CSP__">
+    <title>Chiron | Ruang belajar privat</title>
+    <link rel="stylesheet" href="/app.css">
+    <script type="module" src="/main.js"></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="/" aria-label="Chiron, beranda">
+        <span class="brand-name">CHIRON</span>
+        <span class="brand-caption">RUANG BELAJAR TEKNIS</span>
+      </a>
+      <div id="account-controls" class="account-controls" hidden>
+        <span id="account-email" class="account-email"></span>
+        <button id="sign-out" class="button button-quiet" type="button">Keluar</button>
+      </div>
+    </header>
+
+    <main id="app" class="app-main">
+      <p id="app-status" class="app-status" role="status" aria-live="polite">Memeriksa sesi…</p>
+
+      <section id="login-view" class="login-view" aria-labelledby="login-title" hidden>
+        <p class="eyebrow">AKSES TERBATAS</p>
+        <h1 id="login-title">Masuk ke Chiron</h1>
+        <p class="intro">Gunakan email yang telah diberi akses. Kami akan mengirim tautan masuk sekali pakai.</p>
+        <form id="login-form" novalidate>
+          <label for="login-email">Alamat email</label>
+          <input id="login-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          <button id="login-submit" class="button button-primary" type="submit">Kirim tautan masuk</button>
+        </form>
+        <p id="login-message" class="form-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="reader-view" class="reader-view" aria-labelledby="reader-title" hidden>
+        <div class="reader-heading">
+          <div>
+            <p class="eyebrow">MATERI PRIVAT</p>
+            <h1 id="reader-title">Materi Chiron</h1>
+          </div>
+          <p id="reader-status" class="reader-status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="reader-content" class="reader-content"></div>
+      </section>
+    </main>
+
+    <noscript><p class="noscript-message">JavaScript harus aktif untuk memverifikasi akses.</p></noscript>
+  </body>
+</html>

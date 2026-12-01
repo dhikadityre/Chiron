@@ -1,0 +1,27 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAllowed() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email in [
+          'dhikadityre.dev@gmail.com',
+          'dhikaaditya1@gmail.com',
+          'developer@samir.co.id'
+        ];
+    }
+
+    match /courseManifest/{document} {
+      allow get: if isAllowed();
+      allow list: if false;
+      allow write: if false;
+    }
+
+    match /courseContent/{document} {
+      allow get: if isAllowed();
+      allow list: if false;
+      allow write: if false;
+    }
+  }
+}
