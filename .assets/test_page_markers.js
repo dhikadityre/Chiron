@@ -266,8 +266,8 @@ group1.appendChild(drawerLinkCurrent);
 // Mock Window
 const mockWin = {
   location: {
-    pathname: '/courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html',
-    href: 'http://localhost:8765/courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html'
+    pathname: '/courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html',
+    href: 'http://localhost:8765/courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html'
   },
   localStorage: mockLocalStorage,
   addEventListener: () => {},
@@ -279,11 +279,11 @@ const mockWin = {
     } else if (path.startsWith('/')) {
       this.pathname = path;
     } else if (path === '#') {
-      this.pathname = '/courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html';
+      this.pathname = '/courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html';
     } else if (path.startsWith('../')) {
-      this.pathname = '/courses/samir-mobile-ios/' + path.replace('../', '');
+      this.pathname = '/courses/samir-mobile-master/samir-mobile-ios/' + path.replace('../', '');
     } else {
-      this.pathname = '/courses/samir-mobile-ios/03-understanding-architecture/' + path;
+      this.pathname = '/courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/' + path;
     }
   }
 };
@@ -315,32 +315,32 @@ console.log("✓ Test 1: Initial state correctly initialized for course 'samir-m
 Markers.toggleFavourite();
 state = Markers.getMarkers();
 assert.strictEqual(state.favourites.length, 1);
-assert.strictEqual(state.favourites[0], 'courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
+assert.strictEqual(state.favourites[0], 'courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
 console.log("✓ Test 2: Toggle Favourite ON successfully added current page to favourites");
 
 // 3. Toggle Important
 Markers.toggleImportant();
 state = Markers.getMarkers();
 assert.strictEqual(state.importants.length, 1);
-assert.strictEqual(state.importants[0], 'courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
+assert.strictEqual(state.importants[0], 'courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
 console.log("✓ Test 3: Toggle Important ON successfully added current page to importants");
 
 // 4. Toggle Bookmark
 Markers.toggleBookmark();
 state = Markers.getMarkers();
-assert.strictEqual(state.bookmark, 'courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
+assert.strictEqual(state.bookmark, 'courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
 console.log("✓ Test 4: Toggle Bookmark ON successfully set current page as course bookmark");
 
 // 5. Verify Single Bookmark Exclusivity Rule
 // Simulating another page setting bookmark
-state.bookmark = 'courses/samir-mobile-ios/01-project-foundation/01-application-overview.html';
+state.bookmark = 'courses/samir-mobile-master/samir-mobile-ios/01-project-foundation/01-application-overview.html';
 Markers.refresh();
-assert.strictEqual(Markers.getMarkers().bookmark, 'courses/samir-mobile-ios/01-project-foundation/01-application-overview.html');
+assert.strictEqual(Markers.getMarkers().bookmark, 'courses/samir-mobile-master/samir-mobile-ios/01-project-foundation/01-application-overview.html');
 
 // Now toggle bookmark on current page again -> MUST override the old bookmark!
 Markers.toggleBookmark();
 state = Markers.getMarkers();
-assert.strictEqual(state.bookmark, 'courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
+assert.strictEqual(state.bookmark, 'courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
 console.log("✓ Test 5: Single Bookmark Exclusivity verified! Setting bookmark overrides previous page bookmark");
 
 // 6. Verify Badges Rendering in Tabs
@@ -367,7 +367,7 @@ console.log("✓ Test 8: Badges correctly rendered in Curriculum Drawer (Semua M
 // 9. Verify LocalStorage Persistence
 const stored = JSON.parse(mockLocalStorage.getItem('chiron_markers_samir-mobile-ios'));
 assert(stored, "LocalStorage must contain saved markers");
-assert.strictEqual(stored.bookmark, 'courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
+assert.strictEqual(stored.bookmark, 'courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html');
 assert.strictEqual(stored.favourites.length, 1);
 assert.strictEqual(stored.importants.length, 1);
 console.log("✓ Test 9: LocalStorage persistence verified with correct JSON schema");

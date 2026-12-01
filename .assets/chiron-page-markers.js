@@ -27,6 +27,7 @@
   // Course & Lesson Context
   let currentCourseId = 'default';
   let currentRelLessonPath = '';
+  let currentCourseBasePath = '';
   let activeMarkers = {
     course: 'default',
     bookmark: null,
@@ -44,18 +45,22 @@
 
   function initContext() {
     let path = window.location.pathname.replace(/^\//, '');
-    const idx = path.indexOf('courses/');
-    if (idx !== -1) {
-      path = path.substring(idx);
-    }
-    currentRelLessonPath = path;
-
-    const parts = path.split('/');
-    if (parts.length >= 2 && parts[0] === 'courses') {
-      currentCourseId = parts[1];
+    const courseRoot = 'courses/samir-mobile-master/';
+    const courseRootIndex = path.indexOf(courseRoot);
+    const coursePath = courseRootIndex === -1
+      ? path
+      : path.substring(courseRootIndex + courseRoot.length);
+    const parts = coursePath.split('/');
+    if (parts.length >= 2) {
+      currentCourseId = parts[0];
+      currentCourseBasePath = courseRootIndex === -1
+        ? `/${currentCourseId}`
+        : `/${path.substring(courseRootIndex, courseRootIndex + courseRoot.length)}${currentCourseId}`;
     } else {
       currentCourseId = 'default';
+      currentCourseBasePath = '';
     }
+    currentRelLessonPath = path;
     activeMarkers.course = currentCourseId;
 
     if (!courseUpdates && typeof window !== 'undefined' && window.CHIRON_COURSE_UPDATES) {
@@ -63,15 +68,27 @@
     }
   }
 
+  function getCourseRelativePath(targetPath) {
+    let path = String(targetPath).replace(/^\/+/, '');
+    const courseRoot = 'courses/samir-mobile-master/';
+    if (path.startsWith(courseRoot)) {
+      path = path.substring(courseRoot.length);
+    } else if (path.startsWith('courses/')) {
+      path = path.substring('courses/'.length);
+    }
+    const separator = path.indexOf('/');
+    return separator === -1 ? '' : path.substring(separator + 1);
+  }
+
   function isPageUpdated(targetPath) {
     if (!courseUpdates || !courseUpdates.updated_pages) return false;
-    const clean = targetPath.replace(/^\/?courses\/[^\/]+\//, '').replace(/^\//, '');
+    const clean = getCourseRelativePath(targetPath);
     return Boolean(courseUpdates.updated_pages[clean] || courseUpdates.updated_pages[targetPath]);
   }
 
   function getPageUpdateInfo(targetPath) {
     if (!courseUpdates || !courseUpdates.updated_pages) return null;
-    const clean = targetPath.replace(/^\/?courses\/[^\/]+\//, '').replace(/^\//, '');
+    const clean = getCourseRelativePath(targetPath);
     return courseUpdates.updated_pages[clean] || courseUpdates.updated_pages[targetPath] || null;
   }
 
@@ -218,7 +235,7 @@
         courseUpdates = window.CHIRON_COURSE_UPDATES;
       } else if (typeof fetch === 'function') {
         try {
-          const res = await fetch(`courses/${currentCourseId}/course_updates.json`);
+          const res = await fetch(`${currentCourseBasePath}/course_updates.json`);
           if (res.ok) {
             courseUpdates = await res.json();
           }

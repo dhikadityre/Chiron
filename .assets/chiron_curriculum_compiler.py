@@ -32,8 +32,8 @@ CHIRON_DIR = Path("/Users/samir/Documents/Workspace/Chiron")
 IOS_SOURCE_DIR = Path("/Users/samir/Documents/Workspace/SAMIR/Documentation/docs-learning-curve/iOS")
 FLUTTER_SOURCE_DIR = Path("/Users/samir/Documents/Workspace/SAMIR/Documentation/docs-learning-curve/Flutter")
 
-IOS_TARGET_DIR = CHIRON_DIR / "courses" / "samir-mobile-ios"
-FLUTTER_TARGET_DIR = CHIRON_DIR / "courses" / "samir-mobile-flutter"
+IOS_TARGET_DIR = CHIRON_DIR / "courses" / "samir-mobile-master" / "samir-mobile-ios"
+FLUTTER_TARGET_DIR = CHIRON_DIR / "courses" / "samir-mobile-master" / "samir-mobile-flutter"
 
 # Track definitions
 TRACK_CONFIG = {

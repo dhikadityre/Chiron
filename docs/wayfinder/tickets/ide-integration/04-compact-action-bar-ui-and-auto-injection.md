@@ -56,4 +56,4 @@ Bagaimana merancang styling visual Compact Action Bar di `.assets/style.css` (te
    - Menggantikan atau melengkapi elemen dengan wrapper `chiron-code-action-bar`.
    - Mengaitkan event handler klik ke engine launcher dari Ticket 03.
 3. Verifikasi pada dokumen pelajaran nyata:
-   - `courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html`.
+   - `courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html`.

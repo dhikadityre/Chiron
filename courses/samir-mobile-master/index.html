@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pilih materi pembelajaran teknis Chiron.">
+  <title>Chiron | Materi pembelajaran</title>
+  <link rel="stylesheet" href="../../.assets/style.css">
+  <style>
+    .site-main {
+      width: min(100% - 2rem, 56rem);
+      margin-inline: auto;
+      padding-block: clamp(3rem, 10vh, 7rem);
+    }
+
+    .site-header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--surface-border);
+    }
+
+    .site-kicker {
+      margin-bottom: 0.5rem;
+      color: var(--accent-primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .site-header h1 {
+      margin-bottom: 0.75rem;
+      font-size: clamp(2.5rem, 8vw, 4rem);
+    }
+
+    .site-header p:last-child {
+      max-width: 42rem;
+      color: var(--text-muted);
+    }
+
+    .site-section h2 {
+      margin: 0 0 0.75rem;
+      border: 0;
+      padding: 0;
+      color: var(--text-main);
+      font-size: 1.35rem;
+    }
+
+    .site-nav ul {
+      list-style: none;
+      border-top: 1px solid var(--surface-border);
+    }
+
+    .site-nav li {
+      border-bottom: 1px solid var(--surface-border);
+    }
+
+    .site-nav a {
+      display: grid;
+      min-height: 4rem;
+      gap: 0.2rem;
+      padding: 0.9rem 0.75rem;
+      border-bottom: 0;
+      border-radius: 0.25rem;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover {
+      background: var(--surface-color);
+    }
+
+    .site-nav a:focus-visible {
+      outline: 3px solid var(--accent-primary);
+      outline-offset: 3px;
+    }
+
+    .site-nav strong {
+      color: var(--accent-primary);
+      font-size: 1.05rem;
+    }
+
+    .site-nav span {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    @media (prefers-color-scheme: light) {
+      .site-kicker,
+      .site-nav strong {
+        color: #0369a1;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <main class="site-main">
+    <header class="site-header">
+      <p class="site-kicker">CHIRON · RUANG BELAJAR TEKNIS</p>
+      <h1>Chiron</h1>
+      <p>Materi pembelajaran dan panduan teknis untuk memahami arsitektur aplikasi SAMIR.</p>
+    </header>
+
+    <section class="site-section" aria-labelledby="materials-heading">
+      <h2 id="materials-heading">Pilih materi</h2>
+      <nav class="site-nav" aria-label="Materi pembelajaran Chiron">
+        <ul>
+          <li>
+            <a href="samir-mobile-ios/00-learning-roadmap.html">
+              <strong>Kurikulum SAMIR iOS</strong>
+              <span>Roadmap pembelajaran arsitektur aplikasi iOS.</span>
+            </a>
+          </li>
+          <li>
+            <a href="samir-mobile-flutter/00-learning-roadmap.html">
+              <strong>Kurikulum SAMIR Flutter</strong>
+              <span>Roadmap pembelajaran integrasi Flutter ke aplikasi native.</span>
+            </a>
+          </li>
+          <li>
+            <a href="samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html">
+              <strong>Startup sequence dan initial routing</strong>
+              <span>Materi khusus tentang urutan startup aplikasi.</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

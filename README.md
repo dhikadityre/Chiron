@@ -21,9 +21,9 @@ Selamat datang di **Chiron**. Direktori ini adalah platform mandiri (*independen
 
 | Scope / Namespace | Topik Kursus | Modul | Status | Misi & Roadmaps |
 | :--- | :--- | :---: | :---: | :--- |
-| `samir-mobile-ios` | **SAMIR Mobile iOS Full Architecture Curriculum** | 40 Materi | 🟢 Siap | [MISSION.md](courses/samir-mobile-ios/MISSION.md) • [00-learning-roadmap.html](courses/samir-mobile-ios/00-learning-roadmap.html) |
-| `samir-mobile-flutter` | **SAMIR Mobile Flutter Add-to-App Curriculum** | 40 Materi | 🟢 Siap | [MISSION.md](courses/samir-mobile-flutter/MISSION.md) • [00-learning-roadmap.html](courses/samir-mobile-flutter/00-learning-roadmap.html) |
-| `samir-mobile` | **iOS App Startup Sequence & Initial Routing (Deep Dive)** | 1 Modul | 🟡 Sesi Khusus | [MISSION.md](courses/samir-mobile/app-startup-sequence/MISSION.md) • [0001-startup-sequence.html](courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html) |
+| `samir-mobile-ios` | **SAMIR Mobile iOS Full Architecture Curriculum** | 40 Materi | 🟢 Siap | [MISSION.md](courses/samir-mobile-master/samir-mobile-ios/MISSION.md) • [00-learning-roadmap.html](courses/samir-mobile-master/samir-mobile-ios/00-learning-roadmap.html) |
+| `samir-mobile-flutter` | **SAMIR Mobile Flutter Add-to-App Curriculum** | 40 Materi | 🟢 Siap | [MISSION.md](courses/samir-mobile-master/samir-mobile-flutter/MISSION.md) • [00-learning-roadmap.html](courses/samir-mobile-master/samir-mobile-flutter/00-learning-roadmap.html) |
+| `samir-mobile` | **iOS App Startup Sequence & Initial Routing (Deep Dive)** | 1 Modul | 🟡 Sesi Khusus | [MISSION.md](courses/samir-mobile-master/samir-mobile/app-startup-sequence/MISSION.md) • [0001-startup-sequence.html](courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html) |
 
 ---
 
@@ -76,9 +76,11 @@ Chiron/
 │   └── test_*.py / test_*.js         <-- Unit Test Suites (IDE Bridge, DOM, Fuzzy)
 ├── chiron_config.json                <-- Konfigurasi Mapping GitLab ke Workspace Lokal
 ├── courses/                          <-- Materi Kurikulum Interaktif
-│   ├── samir-mobile-ios/             <-- 40 Modul Lengkap Native iOS
-│   ├── samir-mobile-flutter/         <-- 40 Modul Lengkap Flutter Add-to-App
-│   └── samir-mobile/                 <-- Deep Dive Topik Khusus (App Startup, dll)
+│   └── samir-mobile-master/           <-- Katalog kursus Chiron
+│       ├── index.html                 <-- Halaman awal
+│       ├── samir-mobile/              <-- Deep Dive Topik Khusus (App Startup, dll)
+│       ├── samir-mobile-flutter/      <-- 40 Modul Lengkap Flutter Add-to-App
+│       └── samir-mobile-ios/          <-- 40 Modul Lengkap Native iOS
 ├── docs/                             <-- Dokumentasi Arsitektur & Wayfinder Tickets
 │   └── wayfinder/                    <-- Spesifikasi Map Local, Sidecar Schema & Tickets
 └── README.md                         <-- Dokumentasi Utama
@@ -92,13 +94,13 @@ Chiron/
 Anda dapat langsung membuka berkas materi HTML tanpa menjalankan daemon:
 ```bash
 # Buka Roadmap iOS
-open courses/samir-mobile-ios/00-learning-roadmap.html
+open courses/samir-mobile-master/samir-mobile-ios/00-learning-roadmap.html
 
 # Buka Roadmap Flutter
-open courses/samir-mobile-flutter/00-learning-roadmap.html
+open courses/samir-mobile-master/samir-mobile-flutter/00-learning-roadmap.html
 
 # Buka Modul Startup Sequence
-open courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html
+open courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html
 ```
 
 ### 2. Menjalankan Chiron Background Sync Daemon

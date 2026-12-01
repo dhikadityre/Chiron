@@ -37,8 +37,8 @@ def run_tests():
 
         # Test 2: Save Annotations
         print("3. Testing POST /api/annotations (Saving note and AI question)...")
-        test_file = "courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html"
-        test_sidecar = CHIRON_ROOT / "courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.notes.json"
+        test_file = "courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html"
+        test_sidecar = CHIRON_ROOT / "courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.notes.json"
 
         sample_annotations = [
             {
@@ -120,8 +120,8 @@ def run_tests():
         # Test 6: Verify POST /api/markers (Favourite, Important, Single Bookmark)
         print("7. Testing POST /api/markers...")
         test_course = "samir-mobile-ios"
-        test_bmk = "courses/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html"
-        test_favs = ["courses/samir-mobile-ios/01-project-foundation/01-application-overview.html", test_bmk]
+        test_bmk = "courses/samir-mobile-master/samir-mobile-ios/03-understanding-architecture/03-dependency-direction.html"
+        test_favs = ["courses/samir-mobile-master/samir-mobile-ios/01-project-foundation/01-application-overview.html", test_bmk]
         test_imps = [test_bmk]
 
         markers_payload = json.dumps({

@@ -45,7 +45,7 @@ Bagaimana spesifikasi skema data JSON sidecar (`<lesson>.notes.json`) serta impl
      - `GET /api/queue`: Memindai seluruh modul untuk antrean pertanyaan AI aktif.
   2. [`.assets/chiron-client.js`](file:///Users/samir/Documents/Workspace/Chiron/.assets/chiron-client.js): Client sync adapter dengan probing berkala status daemon dan fallback mulus ke `localStorage`.
   3. [`.assets/test_sync.py`](file:///Users/samir/Documents/Workspace/Chiron/.assets/test_sync.py): Integration test suite yang memverifikasi flow end-to-end (100% Passed).
-  4. Contoh file sidecar kanonikal yang terverifikasi di disk: [`0001-startup-sequence-and-initial-routing.notes.json`](file:///Users/samir/Documents/Workspace/Chiron/courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.notes.json).
+  4. Contoh file sidecar kanonikal yang terverifikasi di disk: [`0001-startup-sequence-and-initial-routing.notes.json`](../../../courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.notes.json).
 - **Unblocked Tickets:**
   - [Ticket 02: Text Selection & Gutter Highlighting Engine](./02-text-selection-and-gutter-highlighting-engine.md) kini menjadi **Unblocked (Frontier)**.
   - [Ticket 04: AI Agent Resolution & Auto-Cleanup Workflow](./04-ai-agent-resolution-and-autoclean.md) kini menjadi **Unblocked (Frontier)**.

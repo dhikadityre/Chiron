@@ -36,7 +36,7 @@ Bagaimana cara mengimplementasikan antarmuka seleksi teks hybrid di browser (Flo
 - **Delivered Assets:**
   1. [`.assets/chiron-annotations.js`](file:///Users/samir/Documents/Workspace/Chiron/.assets/chiron-annotations.js): Engine hybrid selection (desktop mouse range selection + touch iPad gutter triggers), input popover dialog dengan keyboard shortcut (`Cmd+Enter`), DOM `<mark>` renderer, hover/click detail card, serta integrasi auto-save dengan `ChironSync`.
   2. [`.assets/style.css`](file:///Users/samir/Documents/Workspace/Chiron/.assets/style.css): Aturan CSS lengkap untuk highlight stabilo (Amber untuk Note & Cyan untuk AI), floating toolbar melayang, gutter trigger icon, popover input dialog, detail card, dan toast feedback.
-  3. Modul aktif terintegrasi: [`0001-startup-sequence-and-initial-routing.html`](file:///Users/samir/Documents/Workspace/Chiron/courses/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html).
+  3. Modul aktif terintegrasi: [`0001-startup-sequence-and-initial-routing.html`](../../../courses/samir-mobile-master/samir-mobile/app-startup-sequence/lessons/0001-startup-sequence-and-initial-routing.html).
   4. Sandboxing prototype di Second Brain Vault: [`01_Projects/prototypes/chiron/annotations-prototype/index.html`](file:///Users/samir/Documents/Workspace/Obsidian-Vault/second-brain-vault/01_Projects/prototypes/chiron/annotations-prototype/index.html).
 - **Unblocked Tickets:**
   - [Ticket 03: Visibility Filter Controls & Recap Drawer UI](./03-visibility-filter-and-recap-drawer.md) kini menjadi **Unblocked (Frontier)**.
